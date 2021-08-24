@@ -2,7 +2,7 @@
 A full-stack application where students can find yoga classes to take and teacher can host yoga classes. 
 
 ## created by
-| [Diana Beatriztinoco](https://github.com/dianabeatriztinoco)
+| [Diana Beatriztinoco](https://github.com/dianabeatriztinoco) |
 
 ##  [Feature List](https://github.com/lemlooma/viropayati/wiki/MVP-Feature-List)
 
