@@ -42,6 +42,22 @@
 * `teacherId` references `Teachers` table
 > one to many relationship [a teacher can have many reviews but a review belongs to one teacher]
 
+## Classes
+| column name | data type | details  |
+|  -----------| ----------|--------- |
+| id          | integer   | not null, primary key | 
+| title     | string    | not null | 
+| description     | integer   | not null,  Foreign Key |
+| price     | integer   | not null,  Foreign Key |
+| class_date    | datetime  | not null | 
+| address     | string   | not null |
+| city    | string  | not null | 
+| state     | string   | not null |
+| postal_code    | integer  | not null | 
+| created_at  | timestamp | not null | 
+| updated_at  | timestamp | not null |
+
+
 ## ClassBookings
 | column name | data type | details | 
 | ----------- | --------- | ------- | 
