@@ -8,6 +8,10 @@
 * Deleting Class
   * As a logged-in user who is a teacher, I can click on the "Delete" button to permanently delete a a class I created
 
+## Class Feed 
+* Read class feed
+   - As a logged-in user, I can view all classes available 
+
 ## Teacher Review 
 * Create Review 
     - As a logged-in user, I can leave a review for a teacher of class I attended
