@@ -19,7 +19,7 @@
 | bio    | string    | not null | 
 | rate       | integer    | not null | 
 | classId | integer | not null, oriegn key | 
-| created_at  | timestamp | not null | 
+
 
 * `teacherId` references `Users` table 
 > one to one relationship [a user can be a teacher and a teacher can be a user]
