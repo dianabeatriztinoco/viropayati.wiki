@@ -4,15 +4,15 @@ A full-stack application where students can find yoga classes to take and teache
 ## created by
 | [Diana Beatriztinoco](https://github.com/dianabeatriztinoco) |
 
-## [DataBase Schema](https://github.com/lemlooma/viropayati/wiki/Database-Schema)
+## [DataBase Schema](https://github.com/dianabeatriztinoco/viropayati/wiki/Database-Schema)
 
-## [Frontend Routes](https://github.com/lemlooma/viropayati/wiki/Frontend-Routes)
+## [Frontend Routes](https://github.com/dianabeatriztinoco/viropayati/wiki/Frontend-Routes)
 
-##  [Feature List](https://github.com/lemlooma/viropayati/wiki/MVP-Feature-List)
+##  [Feature List](https://github.com/dianabeatriztinoco/viropayati/wiki/MVP-Feature-List)
 
-## [Plain State Shape](https://github.com/lemlooma/viropayati/wiki/Plan-State-Shape)
+## [Plain State Shape](https://github.com/dianabeatriztinoco/viropayati/wiki/Plan-State-Shape)
 
-## [Technologies](https://github.com/lemlooma/viropayati/wiki/Technologies)
+## [Technologies](https://github.com/lemlooma/dianabeatriztinoco/wiki/Technologies)
 
-## [User Stories](https://github.com/lemlooma/viropayati/wiki/User-Stories)
+## [User Stories](https://github.com/lemlooma/dianabeatriztinoco/wiki/User-Stories)
 
