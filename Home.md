@@ -12,7 +12,7 @@ A full-stack application where students can find yoga classes to take and teache
 
 ## [Plain State Shape](https://github.com/dianabeatriztinoco/viropayati/wiki/Plan-State-Shape)
 
-## [Technologies](https://github.com/lemlooma/dianabeatriztinoco/wiki/Technologies)
+## [Technologies](https://github.com/dianabeatriztinoco/viropayati/wiki/Technologies)
 
-## [User Stories](https://github.com/lemlooma/dianabeatriztinoco/wiki/User-Stories)
+## [User Stories](https://github.com/dianabeatriztinoco/viropayati/wiki/User-Stories)
 
